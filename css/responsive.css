@@ -94,11 +94,12 @@ padding-left: 0;
 
 @media (min-width: 1200px) {
   .container {
-    max-width: 1170px;
+    /* max-width: 1170px; */
+    max-width: 100%;
   }
 
   .mi-div-responsivo-b{
-    display: none;
+    /* display: none; */
   }
 }
 
@@ -109,7 +110,7 @@ padding-left: 0;
     width: 50%;
   }
   .mi-div-responsivo-b{
-    display: none;
+    /* display: none; */
   }
 }
 
